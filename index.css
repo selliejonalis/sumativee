@@ -1,0 +1,32 @@
+background{
+	background-color:#99d6ff;
+}
+
+.kotak {
+	max-width:500px;
+	background:lightblue;
+	padding:20px;
+	border-radius:6px;
+	margin:auto;
+}
+
+label {
+	display:block;
+	margin-top:10px;
+	font-weight:bold;
+}
+
+.kotak2 {
+	margin-top:20px;
+	padding:10px;
+	background-color:lightpink;
+	border-radius:8px;
+	font-weight:bold;
+	white-space:pre-line;
+}
+
+.button {
+	padding:20px;
+	border-radius:60px;
+	border:none;
+}
